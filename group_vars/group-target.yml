@@ -1,0 +1,4 @@
+# Filename should be the same as the group name
+    db_name: employee_db
+    db_user: db_user
+    db_pass: Passw0rd
